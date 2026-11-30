@@ -1,0 +1,119 @@
+<!DOCTYPE Html>
+<html>
+<body>
+
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<div class="gallery-container">
+<div class="card">
+<img src="https://images.nationalgeographic.org/image/upload/t_edhub_resource_key_image/v1638892506/EducationHub/photos/the-great-wall-of-china.jpg" alt="Image 1">
+<div class="details">
+<strong>Great Wall of China</strong><br>
+A vast defensive fortification system spanning over 13,000 miles (around 21,000 km), with construction starting as early as the 7th century BCE and major unification under Emperor Qin Shi Huang.
+</div>
+</div>
+
+
+<div class="card">
+<img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SBnXws14zkQeRps9PYCB0map8q8uPVNfq9_eqZls9XXYyBf29SAmUmslBvTqRAGvDBpin5S71JU1BByam-g_8ZTVPYk8LyQOA_sVFcGR1KJzDNPVzqTKJeguY7iTpoAjC97yQ=s680-w680-h510-rw" alt="Image 2">
+<div class="details">
+<strong>Chichén Itzá</strong><br>
+A pre-Columbian Mayan city in the Yucatán known for the El Castillo step pyramid, astronomical alignment, and a large ball court </div>
+</div>
+
+
+<div class="card">
+<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcRL85CtuSK69mQrUd3-Hn5-Y5oiZp9qi5Bnh1xq44DW9YTNWyhQJ_OzYSqtTUlRUbH5yCYiuc6EImCno32fOqyeNQtVeeXsAuWr62jI4fOFhmxW59gnzEALmD4cJgtJxmvJeBLlw=s680-w680-h510-rw" alt="Image 3">
+<div class="details">
+<strong>Petra</strong><br>
+An ancient Nabataean capital dating from around the 1st century BCE / 312 BCE, famous for structures carved into rose-red sandstone cliffs and advanced water management.</div>
+</div>
+
+<div class="card">
+<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcLCiuNQYMwmHpjWb2oUAZUTTZYS6ZXVpXJsqi4VY7kMsx82nb98fElqyqCmU3Uj1qApBFi1oPOOwLkZ56zqsSRPCs-ZdT5rjATdgHrr08tt76-jVdQOGRL1P4ayN78H9bg3pLA7Q=s680-w680-h510-rw" alt="Image 5">
+<div class="details">
+<strong>Machu Picchu</strong><br>
+ A 15th-century Inca estate high in the Andes Mountains built with dry-stone, earthquake-resistant masonry.
+</div>
+</div>
+
+
+<div class="card">
+<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLe0T6kR0bl57bPELNCc-h__ql9R3XAzsE2cE3V9OLR4EahzHUT-qMkrm3C-oicEYUe0WuWZPBBj5Id4QNFX2TcJrtSqsQOSNiJKEaubU44L39qjBHnxg2NeytW3gPQ0nn1puJ_3=s680-w680-h510-rw" alt="Image 5">
+<div class="details">
+<strong>Christ the Redeemer</strong><br>
+A 98-foot Art Deco statue overlooking Rio de Janeiro, completed in 1931.
+</div>
+</div>
+
+
+<div class="card">
+<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfBJTIl1gJ6BwJuEPr_kw5pPcBb8MNl6UpDcl722tAi97GjWGtwapM5A8hBygUzF0uIv3kyOPem3vy3T0aKIQP_FDHpmUAmh04ZiaZ42fgEon8vdNdgXOfZP8Y_RhwRanRZ0tAprQ=s680-w680-h510-rw" alt="Image 6">
+<div class="details">
+<strong>Colosseum</strong><br>
+An ancient Roman amphitheater in Rome completed in AD 80 that held tens of thousands of spectators using arches, concrete, and underground chambers.
+</div>
+</div>
+
+
+<div class="card">
+<img src="https://lh3.googleusercontent.com/grass-cs/AABkmLd4Gp85xHWMo5U05CHNywV5F-RwrvyCIhzseI48vbUf5AVyjmh3vJ-pY06VF-09sGaNfNn42FOCfcAKkvdvvqyHvWgAHpOxWKlR9iM_ADBnxbBzdYqO3dw87J9fvhJO5qfiKig=s680-w680-h510-rw" alt="Image 7">
+<div class="details">
+<strong>Colosseum</strong><br>
+A white-marble mausoleum in Agra completed around 1648–1653 by Mughal Emperor Shah Jahan in memory of Mumtaz Mahal.
+</div>
+</div>
+</body>
+<head>
+<style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 40px 20px;
+      background-color: #690101;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .gallery-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 20px;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+
+    .card {
+      width: 260px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 14px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+
+    .card img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+      margin: 0 auto 12px auto;
+    }
+    </style>
+    </head>
